@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="ind1.css">
+
+
+  <div class="box">
+    <h2>Temperature Converter</h2>
+    <select id="choice">
+      <option value="1">1) Celsius → Fahrenheit</option>
+      <option value="2">2) Fahrenheit → Celsius</option>
+      <option value="3">3) Celsius → Kelvin</option>
+      <option value="4">4) Kelvin → Celsius</option>
+      <option value="5">5) Fahrenheit → Kelvin</option>
+      <option value="6">6) Kelvin → Fahrenheit</option>
+    </select><br>
+    <input type="number" id="value" placeholder="Enter temperature" /><br>
+    <button onclick="convertTemp()">Convert</button>
+    <p id="output"></p>
+  </div>
+</body>
+</html>
